@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="sq">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Nisja Agency</title>
+  <link rel="stylesheet" href="css/login.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+  <header>
+    <div class="page top">
+      <a class="logo" href="index.html">
+        Nisja <span>Agency</span>
+      </a>
+
+      <button class="menu-button" id="menuBtn" type="button">
+        ☰ Menu
+      </button>
+
+      <nav id="menu">
+        <a href="index.html">Ballina</a>
+        <a href="fluturimet.html">Fluturimet</a>
+        <a href="rreth-nesh.html">Rreth nesh</a>
+        <a href="login.html" class="active">Login</a>
+        <a href="register.html" class="signup">Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page part">
+
+      <div class="login-container">
+
+        <div class="login-image">
+          <img src="images/flight1.jpg" alt="Udhëtim me aeroplan">
+        </div>
+
+        <div class="form">
+
+          <h1>Mirë se erdhe!</h1>
+          <p class="description">
+            Kyçu në llogarinë tënde për të vazhduar.
+          </p>
+
+          <form id="loginForm">
+
+            <label for="loginEmail">Email</label>
+            <input type="email" id="loginEmail"
+              placeholder="email@shembull.com"
+              autocomplete="email" required>
+
+            <label for="loginPassword">Fjalëkalimi</label>
+            <input type="password" id="loginPassword"
+              placeholder="Shkruaj fjalëkalimin"
+              autocomplete="current-password"
+              minlength="6" required>
+
+            <label class="choice">
+              <input type="checkbox" class="show-password"
+                data-target="loginPassword">
+              Shfaq fjalëkalimin
+            </label>
+
+            <button type="submit">Kyçu</button>
+
+            <p class="message" id="loginMessage"></p>
+
+          </form>
+
+          <p class="register-text">
+            Nuk ke llogari?
+            <a href="register.html">Regjistrohu</a>
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+  </main>
+
+  <footer>
+    <div class="page footer">
+      <p>© 2026 Nisja Agency. Të gjitha të drejtat e rezervuara.</p>
+      <p>Udhëto lehtë me ne!</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>
