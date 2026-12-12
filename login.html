@@ -6,7 +6,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Login | Nisja Agency</title>
   <link rel="stylesheet" href="css/login.css">
-  <script src="js/script.js" defer></script>
 </head>
 
 <body>
@@ -47,18 +46,22 @@
             Kyçu në llogarinë tënde për të vazhduar.
           </p>
 
-          <form id="loginForm">
+          <form id="loginForm" novalidate>
 
             <label for="loginEmail">Email</label>
             <input type="email" id="loginEmail"
               placeholder="email@shembull.com"
               autocomplete="email" required>
 
+            <small id="errorLoginEmail" style="color: red;"></small>
+
             <label for="loginPassword">Fjalëkalimi</label>
             <input type="password" id="loginPassword"
               placeholder="Shkruaj fjalëkalimin"
               autocomplete="current-password"
-              minlength="6" required>
+              minlength="8" required>
+
+            <small id="errorLoginPassword" style="color: red;"></small>
 
             <label class="choice">
               <input type="checkbox" class="show-password"
@@ -90,6 +93,8 @@
       <p>Udhëto lehtë me ne!</p>
     </div>
   </footer>
+    <script src="js/script.js" defer></script>
+
 
 </body>
 
