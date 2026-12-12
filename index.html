@@ -6,7 +6,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ballina | Nisja Agency</title>
   <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js"></script>
 </head>
 
 <body>
@@ -60,6 +59,70 @@
     </div>
   </div>
 </section>
+<div class="slider-wrapper">
+
+  <div class="slider-track" id="sliderTrack">
+
+    <div class="slide active">
+      <img src="https://images.unsplash.com/photo-1606768666853-403c90a981ad?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Udhëtime" />
+      <div class="caption">
+        <span class="caption-tag">Nisja Agency</span>
+        <h2>Udhëtimi juaj fillon këtu</h2>
+        <p>Zbuloni destinacione të reja dhe udhëtoni me ne drejt vendeve tuaja të preferuara.</p>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="https://images.unsplash.com/photo-1569154941061-e231b4725ef1?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Fluturime" />
+      <div class="caption">
+        <span class="caption-tag">Fluturime</span>
+        <h2>Fluturime drejt destinacioneve tuaja</h2>
+        <p>Gjeni fluturime me çmime të volitshme dhe planifikoni udhëtimin tuaj me lehtësi.</p>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="https://images.unsplash.com/photo-1610642372651-fe6e7bc209ef?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Destinacione" />
+      <div class="caption">
+        <span class="caption-tag">Destinacione</span>
+        <h2>Zbuloni botën me ne</h2>
+        <p>Nga Stambolli në Vjenë dhe Berlin, zgjidhni destinacionin tuaj të ardhshëm.</p>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="https://images.unsplash.com/photo-1483450388369-9ed95738483c?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Rezervime" />
+      <div class="caption">
+        <span class="caption-tag">Rezervime</span>
+        <h2>Rezervoni udhëtimin tuaj</h2>
+        <p>Na kontaktoni për informacione, oferta dhe rezervime të biletave të fluturimit.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <button class="btn-nav btn-prev" id="btnPrev" aria-label="Para">
+    <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+  </button>
+  <button class="btn-nav btn-next" id="btnNext" aria-label="Pas">
+    <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+  </button>
+
+  <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+
+  <div class="dots">
+    <button class="dot active" data-index="0" aria-label="Slide 1"></button>
+    <button class="dot" data-index="1" aria-label="Slide 2"></button>
+    <button class="dot" data-index="2" aria-label="Slide 3"></button>
+    <button class="dot" data-index="3" aria-label="Slide 4"></button>
+  </div>
+
+  <div class="counter"><span id="counterCurrent">1</span> / 4</div>
+
+</div>
+
+</div>
+
   </main>
   <footer>
     <div class="page footer">
@@ -67,6 +130,9 @@
       <p>Udhëto lehtë me ne!</p>
     </div>
   </footer>
+    <script src="js/script.js" defer></script>
+
+  
 </body>
 
 </html>
